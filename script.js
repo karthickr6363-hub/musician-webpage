@@ -299,6 +299,33 @@ forwardBtn.addEventListener('click', () => {
     }
 });
 
+// Top bar buttons navigation
+const upgradeBtnTop = document.getElementById('upgradeBtnTop');
+const userProfileBtn = document.getElementById('userProfileBtn');
+
+function showSection(targetId) {
+    // Update active nav link
+    navLinks.forEach(l => {
+        l.parentElement.classList.remove('active');
+        if (l.getAttribute('href') === `#${targetId}`) {
+            l.parentElement.classList.add('active');
+        }
+    });
+    
+    // Show corresponding section
+    contentSections.forEach(section => {
+        section.classList.remove('active');
+        if (section.id === targetId) {
+            section.classList.add('active');
+            // Scroll to top
+            document.querySelector('.main-content').scrollTop = 0;
+        }
+    });
+}
+
+upgradeBtnTop.addEventListener('click', () => showSection('upgrade'));
+userProfileBtn.addEventListener('click', () => showSection('profile'));
+
 // Category cards
 document.querySelectorAll('.category-card').forEach(card => {
     card.addEventListener('click', () => {

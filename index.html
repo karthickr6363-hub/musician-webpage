@@ -1,12 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Music Streaming Platform</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%231DB954%22/><path d=%22M70 25l-30 8v35.4c-2.4-1.5-6-2.4-10-2.4-5.5 0-10 2.2-10 5s4.5 5 10 5 10-2.2 10-5V43l20-5.3V57.4c-2.4-1.5-6-2.4-10-2.4-5.5 0-10 2.2-10 5s4.5 5 10 5 10-2.2 10-5V25z%22 fill=%22white%22/></svg>">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
     <div class="container">
         <!-- Sidebar -->
@@ -33,19 +37,15 @@
                         <i class="fas fa-heart"></i>
                         <span>Liked Songs</span>
                     </div>
-                    <div class="playlist-item">
-                        <i class="fas fa-music"></i>
-                        <span>My Playlist #1</span>
-                    </div>
-                    <div class="playlist-item">
-                        <i class="fas fa-music"></i>
-                        <span>My Playlist #2</span>
-                    </div>
-                    <div class="playlist-item">
-                        <i class="fas fa-music"></i>
-                        <span>My Playlist #3</span>
-                    </div>
                 </div>
+            </div>
+            <div class="sidebar-footer">
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="#profile"><i class="fas fa-user"></i> Profile</a></li>
+                        <li><a href="#upgrade"><i class="fas fa-gem"></i> Premium</a></li>
+                    </ul>
+                </nav>
             </div>
         </aside>
 
@@ -62,8 +62,8 @@
                     <input type="text" id="searchInput" placeholder="What do you want to listen to?">
                 </div>
                 <div class="user-menu">
-                    <button class="upgrade-btn">Upgrade</button>
-                    <div class="user-profile">
+                    <button class="upgrade-btn" id="upgradeBtnTop">Upgrade</button>
+                    <div class="user-profile" id="userProfileBtn">
                         <i class="fas fa-user-circle"></i>
                         <span>Profile</span>
                         <i class="fas fa-chevron-down"></i>
@@ -78,27 +78,33 @@
                     <h1>Good evening</h1>
                     <div class="quick-access">
                         <div class="quick-item">
-                            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=150&h=150&fit=crop" alt="Daily Mix 1">
+                            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=150&h=150&fit=crop"
+                                alt="Daily Mix 1">
                             <span>Daily Mix 1</span>
                         </div>
                         <div class="quick-item">
-                            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=150&h=150&fit=crop" alt="Discover Weekly">
+                            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=150&h=150&fit=crop"
+                                alt="Discover Weekly">
                             <span>Discover Weekly</span>
                         </div>
                         <div class="quick-item">
-                            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=150&h=150&fit=crop" alt="Release Radar">
+                            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=150&h=150&fit=crop"
+                                alt="Release Radar">
                             <span>Release Radar</span>
                         </div>
                         <div class="quick-item">
-                            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=150&h=150&fit=crop" alt="Liked Songs">
+                            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=150&h=150&fit=crop"
+                                alt="Liked Songs">
                             <span>Liked Songs</span>
                         </div>
                         <div class="quick-item">
-                            <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=150&h=150&fit=crop" alt="Chill Mix">
+                            <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=150&h=150&fit=crop"
+                                alt="Chill Mix">
                             <span>Chill Mix</span>
                         </div>
                         <div class="quick-item">
-                            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=150&h=150&fit=crop" alt="Rock Classics">
+                            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=150&h=150&fit=crop"
+                                alt="Rock Classics">
                             <span>Rock Classics</span>
                         </div>
                     </div>
@@ -107,7 +113,8 @@
                     <div class="album-grid">
                         <div class="album-card">
                             <div class="album-image">
-                                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&h=400&fit=crop" alt="Daily Mix 1">
+                                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&h=400&fit=crop"
+                                    alt="Daily Mix 1">
                                 <button class="play-btn"><i class="fas fa-play"></i></button>
                             </div>
                             <h3>Daily Mix 1</h3>
@@ -115,7 +122,8 @@
                         </div>
                         <div class="album-card">
                             <div class="album-image">
-                                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400&h=400&fit=crop" alt="Discover Weekly">
+                                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400&h=400&fit=crop"
+                                    alt="Discover Weekly">
                                 <button class="play-btn"><i class="fas fa-play"></i></button>
                             </div>
                             <h3>Discover Weekly</h3>
@@ -123,7 +131,8 @@
                         </div>
                         <div class="album-card">
                             <div class="album-image">
-                                <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=400&h=400&fit=crop" alt="Release Radar">
+                                <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=400&h=400&fit=crop"
+                                    alt="Release Radar">
                                 <button class="play-btn"><i class="fas fa-play"></i></button>
                             </div>
                             <h3>Release Radar</h3>
@@ -131,7 +140,8 @@
                         </div>
                         <div class="album-card">
                             <div class="album-image">
-                                <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=400&h=400&fit=crop" alt="Chill Mix">
+                                <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=400&h=400&fit=crop"
+                                    alt="Chill Mix">
                                 <button class="play-btn"><i class="fas fa-play"></i></button>
                             </div>
                             <h3>Chill Mix</h3>
@@ -139,7 +149,8 @@
                         </div>
                         <div class="album-card">
                             <div class="album-image">
-                                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&h=400&fit=crop" alt="Rock Classics">
+                                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&h=400&fit=crop"
+                                    alt="Rock Classics">
                                 <button class="play-btn"><i class="fas fa-play"></i></button>
                             </div>
                             <h3>Rock Classics</h3>
@@ -147,7 +158,8 @@
                         </div>
                         <div class="album-card">
                             <div class="album-image">
-                                <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400&h=400&fit=crop" alt="Pop Hits">
+                                <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400&h=400&fit=crop"
+                                    alt="Pop Hits">
                                 <button class="play-btn"><i class="fas fa-play"></i></button>
                             </div>
                             <h3>Pop Hits</h3>
@@ -159,7 +171,8 @@
                     <div class="album-grid">
                         <div class="album-card">
                             <div class="album-image">
-                                <img src="https://images.unsplash.com/photo-1514327605112-b887c0e61c0a?w=400&h=400&fit=crop" alt="Album">
+                                <img src="https://images.unsplash.com/photo-1514327605112-b887c0e61c0a?w=400&h=400&fit=crop"
+                                    alt="Album">
                                 <button class="play-btn"><i class="fas fa-play"></i></button>
                             </div>
                             <h3>Midnight Vibes</h3>
@@ -167,7 +180,8 @@
                         </div>
                         <div class="album-card">
                             <div class="album-image">
-                                <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?w=400&h=400&fit=crop" alt="Album">
+                                <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?w=400&h=400&fit=crop"
+                                    alt="Album">
                                 <button class="play-btn"><i class="fas fa-play"></i></button>
                             </div>
                             <h3>Electric Dreams</h3>
@@ -175,7 +189,8 @@
                         </div>
                         <div class="album-card">
                             <div class="album-image">
-                                <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=400&h=400&fit=crop" alt="Album">
+                                <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=400&h=400&fit=crop"
+                                    alt="Album">
                                 <button class="play-btn"><i class="fas fa-play"></i></button>
                             </div>
                             <h3>Summer Nights</h3>
@@ -183,7 +198,8 @@
                         </div>
                         <div class="album-card">
                             <div class="album-image">
-                                <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=400&h=400&fit=crop" alt="Album">
+                                <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=400&h=400&fit=crop"
+                                    alt="Album">
                                 <button class="play-btn"><i class="fas fa-play"></i></button>
                             </div>
                             <h3>Neon Lights</h3>
@@ -236,24 +252,139 @@
                     </div>
                     <div class="library-content">
                         <div class="library-item">
-                            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=120&h=120&fit=crop" alt="Playlist">
+                            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=120&h=120&fit=crop"
+                                alt="Playlist">
                             <div class="library-item-info">
                                 <h3>Liked Songs</h3>
                                 <p>Playlist • 120 songs</p>
                             </div>
                         </div>
                         <div class="library-item">
-                            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=120&h=120&fit=crop" alt="Playlist">
+                            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=120&h=120&fit=crop"
+                                alt="Playlist">
                             <div class="library-item-info">
                                 <h3>My Playlist #1</h3>
                                 <p>Playlist • 45 songs</p>
                             </div>
                         </div>
                         <div class="library-item">
-                            <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=120&h=120&fit=crop" alt="Playlist">
+                            <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=120&h=120&fit=crop"
+                                alt="Playlist">
                             <div class="library-item-info">
                                 <h3>My Playlist #2</h3>
                                 <p>Playlist • 30 songs</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Profile Section -->
+                <section class="content-section" id="profile">
+                    <div class="profile-header">
+                        <div class="profile-avatar">
+                            <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=400&h=400&fit=crop"
+                                alt="Avatar">
+                        </div>
+                        <div class="profile-info">
+                            <span class="profile-badge">Profile</span>
+                            <h1>John Doe</h1>
+                            <div class="profile-stats">
+                                <span>15 Public Playlists</span>
+                                <span>•</span>
+                                <span>158 Followers</span>
+                                <span>•</span>
+                                <span>210 Following</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="profile-actions">
+                        <button class="edit-profile-btn">Edit Profile</button>
+                        <button class="more-btn"><i class="fas fa-ellipsis-h"></i></button>
+                    </div>
+
+                    <div class="profile-content">
+                        <h2>Top artists this month</h2>
+                        <div class="artist-grid">
+                            <div class="artist-card">
+                                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=200&h=200&fit=crop"
+                                    alt="Artist">
+                                <h3>The Weeknd</h3>
+                                <p>Artist</p>
+                            </div>
+                            <div class="artist-card">
+                                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=200&h=200&fit=crop"
+                                    alt="Artist">
+                                <h3>Daft Punk</h3>
+                                <p>Artist</p>
+                            </div>
+                            <div class="artist-card">
+                                <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=200&h=200&fit=crop"
+                                    alt="Artist">
+                                <h3>Billie Eilish</h3>
+                                <p>Artist</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Upgrade Section -->
+                <section class="content-section" id="upgrade">
+                    <div class="upgrade-banner">
+                        <h1>Get Premium free for 1 month</h1>
+                        <p>Only ₹119/month after. Cancel anytime.</p>
+                        <div class="banner-btns">
+                            <button class="btn-primary">GET STARTED</button>
+                            <button class="btn-secondary">SEE OTHER PLANS</button>
+                        </div>
+                    </div>
+
+                    <div class="pricing-section">
+                        <h2>Pick your Premium</h2>
+                        <div class="pricing-grid">
+                            <div class="price-card">
+                                <div class="price-header">
+                                    <span class="badge">Free for 1 month</span>
+                                    <h3>Individual</h3>
+                                    <p class="price">₹119 / month after offer period</p>
+                                    <p class="account-count">1 account</p>
+                                </div>
+                                <ul class="price-features">
+                                    <li><i class="fas fa-check"></i> Ad-free music listening</li>
+                                    <li><i class="fas fa-check"></i> Play anywhere - even offline</li>
+                                    <li><i class="fas fa-check"></i> On-demand playback</li>
+                                </ul>
+                                <button class="price-btn">GET STARTED</button>
+                            </div>
+
+                            <div class="price-card popular">
+                                <div class="price-header">
+                                    <span class="badge">Free for 1 month</span>
+                                    <h3>Duo</h3>
+                                    <p class="price">₹149 / month after offer period</p>
+                                    <p class="account-count">2 accounts</p>
+                                </div>
+                                <ul class="price-features">
+                                    <li><i class="fas fa-check"></i> 2 Premium accounts</li>
+                                    <li><i class="fas fa-check"></i> Duo Mix: A playlist for two</li>
+                                    <li><i class="fas fa-check"></i> Ad-free, offline, on-demand</li>
+                                </ul>
+                                <button class="price-btn">GET STARTED</button>
+                            </div>
+
+                            <div class="price-card">
+                                <div class="price-header">
+                                    <span class="badge">Free for 1 month</span>
+                                    <h3>Family</h3>
+                                    <p class="price">₹179 / month after offer period</p>
+                                    <p class="account-count">Up to 6 accounts</p>
+                                </div>
+                                <ul class="price-features">
+                                    <li><i class="fas fa-check"></i> 6 Premium accounts</li>
+                                    <li><i class="fas fa-check"></i> Family Mix: A playlist for your family</li>
+                                    <li><i class="fas fa-check"></i> Block explicit music</li>
+                                </ul>
+                                <button class="price-btn">GET STARTED</button>
                             </div>
                         </div>
                     </div>
@@ -265,7 +396,8 @@
         <div class="player-bar">
             <div class="player-left">
                 <div class="now-playing">
-                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=112&h=112&fit=crop" alt="Now Playing" id="nowPlayingImg">
+                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=112&h=112&fit=crop"
+                        alt="Now Playing" id="nowPlayingImg">
                     <div class="track-info">
                         <span class="track-name" id="trackName">Song Title</span>
                         <span class="artist-name" id="artistName">Artist Name</span>
@@ -304,4 +436,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>
